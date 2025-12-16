@@ -1,0 +1,16 @@
+2025-12-15 16:39:20,211 - INFO - =========KNeighborsClassifier===========
+2025-12-15 16:39:35,078 - INFO - KNN Test Accuracy : 0.8860333333333333
+2025-12-15 16:39:35,078 - INFO - =========GaussianNB===========
+2025-12-15 16:39:35,218 - INFO - Naive Bayes Test Accuracy : 0.9336666666666666
+2025-12-15 16:39:35,218 - INFO - =========LogisticRegression===========
+2025-12-15 16:39:35,533 - INFO - LogisticRegression Test Accuracy : 0.9257
+2025-12-15 16:39:35,533 - INFO - =========DecisionTreeClassifier===========
+2025-12-15 16:39:38,065 - INFO - DecisionTreeClassifier Test Accuracy : 0.8412666666666667
+2025-12-15 16:39:38,065 - INFO - =========RandomForestClassifier===========
+2025-12-15 16:39:41,597 - INFO - RandomForestClassifier Test Accuracy : 0.925
+2025-12-15 16:39:41,597 - INFO - =========AdabostClassifier===========
+2025-12-15 16:39:42,428 - INFO - AdaBoostClassifier Test Accuracy : 0.8931666666666667
+2025-12-15 16:39:42,428 - INFO - =========GradientBoostingClassifier===========
+2025-12-15 16:39:46,036 - INFO - GradientBoostingClassifier Test Accuracy : 0.7967666666666666
+2025-12-15 16:39:46,037 - INFO - =========XGBClassifier===========
+2025-12-15 16:39:49,026 - INFO - XGBClassifier Test Accuracy : 0.6528
