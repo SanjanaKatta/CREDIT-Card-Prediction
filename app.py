@@ -7,7 +7,7 @@ from sklearn.preprocessing import StandardScaler
 app = Flask(__name__)
 
 # Load model and scaler
-with open("credit_card.pkl", "rb") as f:
+with open("Credit_Card.pkl", "rb") as f:
     model = pickle.load(f)
 
 with open("scaler.pkl", "rb") as f:
@@ -30,4 +30,5 @@ def fun3():
         return render_template('index.html', prediction_text="Good Customer")
 
 if __name__ == "__main__":
+
     app.run(debug=True)
