@@ -155,34 +155,6 @@ with open('Credit_Card.pkl', 'wb') as f:
 
 ---
 
-## ▶️ How to Run the Project
-
-1. Clone the repository
-
-```bash
-git clone https://github.com/your-username/credit-card-default-prediction.git
-```
-
-2. Install dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
-3. Run the Flask application
-
-```bash
-python app.py
-```
-
-4. Open browser and navigate to:
-
-```
-http://127.0.0.1:5000/
-```
-
----
-
 ## 📌 Use Cases
 
 * Banking risk analysis
@@ -197,13 +169,6 @@ http://127.0.0.1:5000/
 * Model monitoring and retraining
 * Improved UI/UX
 * API-based deployment
-
----
-
-## 👩‍💻 Author
-
-**Sanjana Katta**
-B.Tech – Computer Science & Engineering
 
 ---
 
